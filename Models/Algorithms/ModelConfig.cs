@@ -2,7 +2,7 @@ using System.Collections.Generic;
 
 namespace CudaWcetApp.Algorithms
 {
-    /// <summary>All the constants of the model in one place, so nothing is hidden inside the code.</summary>
+    /// <summary>Pipeline capacities, contention factors, and memory latencies used by the estimator.</summary>
     public class ModelConfig
     {
         public int ThreadsPerWarp { get; set; } = 32;

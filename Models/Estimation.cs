@@ -9,10 +9,9 @@ namespace CudaWcetApp.Models
         public Dictionary<string, long> ComputePipelineContention { get; set; } = new();  // C_p per pipeline
         public long TotalEstimatedCycles { get; set; }
 
-        // Extra info so you can see what the model did:
         public int ActiveWarps { get; set; }
         public Dictionary<string, int> InstructionsPerPipeline { get; set; } = new();
-        /// <summary>Opcodes that were not found in Table 1. They are NOT counted - add them to Data/instructions.csv.</summary>
+        /// <summary>Opcodes excluded from instruction-delay and pipeline counts because they are missing from the instruction table.</summary>
         public SortedSet<string> UnmappedOpcodes { get; set; } = new();
     }
 }

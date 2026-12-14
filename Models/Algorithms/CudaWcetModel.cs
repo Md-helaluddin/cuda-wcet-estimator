@@ -14,7 +14,6 @@ namespace CudaWcetApp.Algorithms
         public static InstructionTable DefaultTable =>
             _defaultTable ??= InstructionTable.LoadCsv(Path.Combine(AppContext.BaseDirectory, "Data", "instructions.csv"));
 
-        // Keeps your original call:  EstimateKernelExecutionTime(kernel, 48)
         public static EstimationResult EstimateKernelExecutionTime(List<SASSInstruction> kernel, int activeWarps)
             => Estimate(kernel, activeWarps, DefaultTable, new ModelConfig());
 
